@@ -220,6 +220,11 @@ ul.km-camping-actors {
         &:hover i {
             box-shadow: none;
         }
+
+        i {
+            height: 100%;
+            width: 100%;
+        }
     }
 
     li.km-camping-actor {
