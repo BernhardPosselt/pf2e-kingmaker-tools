@@ -93,8 +93,8 @@
         </div>
         <div title="{{localizeKM "camping.hexplorationActivities"}}"><b>{{localizeKM "camping.hexActivities"}}:</b> {{hexplorationActivitiesAvailable}}
             /{{hexplorationActivitiesMax}}</div>
-        <div>{{> formElement region}}</div>
         {{#if isGM}}
+            <div>{{> formElement region}}</div>
             <div id="km-camping-encounter">
                 <button type="button" data-action="increase-encounter-dc" data-value="-1" title="{{localizeKM "camping.decreaseDc"}}">
                     <i class="fa-solid fa-minus"></i></button>
@@ -115,6 +115,9 @@
                         class="fa-solid fa-dice-d20"></i><i
                         class="fa-solid fa-skull"></i></button>
             </div>
+        {{else}}
+            <div hidden="hidden">{{> formElement region}}</div>
+            <div>{{regionName}}</div>
         {{/if}}
     </div>
     <ul class="km-camping-actors">

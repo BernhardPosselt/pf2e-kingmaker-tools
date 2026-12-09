@@ -173,6 +173,7 @@ external interface CampingSheetContext : ValidatedHandlebarsContext {
     var restDurationLeft: String?
     var encounterDc: Int
     var region: FormElementContext
+    var regionName: String?
     var section: String
     var prepareCampSection: Boolean
     var campingActivitiesSection: Boolean
@@ -1035,6 +1036,7 @@ class CampingSheet(
             partId = parent.partId,
             recipes = recipesContext,
             terrain = currentTerrain,
+            regionName = currentRegion?.name,
             region = Select(
                 label = t("camping.region"),
                 value = currentRegion?.name,
@@ -1043,7 +1045,6 @@ class CampingSheet(
                 },
                 required = true,
                 name = "region",
-                disabled = !isGM,
                 stacked = false,
             ).toContext(),
             pxTimeOffset = pxTimeOffset,

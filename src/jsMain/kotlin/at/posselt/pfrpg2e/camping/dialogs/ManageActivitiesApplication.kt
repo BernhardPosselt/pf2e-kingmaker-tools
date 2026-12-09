@@ -95,6 +95,7 @@ class ManageActivitiesApplication(
                 .filter { !enabled.contains(it.id) }
                 .map { it.id }
                 .toTypedArray()
+            // TODO: locking activities does not remove actors set doing them
             actor.setCamping(camping)
         }
         undefined

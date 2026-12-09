@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+* Do not reset zone to empty string when a player changes a skill or degree of success on the camping sheet
+
+
 ## [6.4.1] - 2026-08-30
 
 ### Fixed
